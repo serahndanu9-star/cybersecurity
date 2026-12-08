@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serah Cyber Defense</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🛡 SERAH CYBER DEFENSE</div>
+    <div class="status">● COMMAND CENTER ONLINE</div>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <h1>Security Operations Center</h1>
+        <p>Advanced simulated network monitoring and threat detection.</p>
+    </section>
+
+    <section class="stats">
+        <div class="card">
+            <h3>THREATS DETECTED</h3>
+            <h2 id="threats">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>NETWORK STATUS</h3>
+            <h2 class="green" id="networkStatus">SECURE</h2>
+        </div>
+
+        <div class="card">
+            <h3>FIREWALL</h3>
+            <h2 class="green" id="firewall">ACTIVE</h2>
+        </div>
+
+        <div class="card">
+            <h3>SECURITY SCORE</h3>
+            <h2 id="score">100%</h2>
+        </div>
+    </section>
+
+    <section class="main-grid">
+
+        <div class="panel">
+            <h2>🌐 LIVE THREAT RADAR</h2>
+
+            <div class="radar" id="radar">
+                <div class="node n1"></div>
+                <div class="node n2"></div>
+                <div class="node n3"></div>
+                <div class="node n4"></div>
+            </div>
+
+            <div class="radar-label" id="radarStatus">
+                SCANNING NETWORK...
+            </div>
+
+            <div class="controls">
+                <button id="scanBtn">SCAN NETWORK</button>
+                <button id="threatBtn">SIMULATE THREAT</button>
+                <button id="firewallBtn">FIREWALL CONTROL</button>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>🚨 Threat Intelligence</h2>
+            <div id="threatInfo">No active simulated threats.</div>
+
+            <br>
+
+            <h2>🛡 Protection Status</h2>
+            <p id="protection">All systems protected.</p>
+        </div>
+
+        <div class="panel full">
+            <h2>📡 Live Security Activity</h2>
+            <div class="logs" id="logs">
+                <div class="log-entry">[SYSTEM] Command center initialized.</div>
+                <div class="log-entry">[NETWORK] Radar activated.</div>
+                <div class="log-entry">[FIREWALL] Protection active.</div>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    SERAH CYBER DEFENSE © 2026 | DIGITAL PROTECTION SYSTEM
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
